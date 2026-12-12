@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore categories and discover your next great read at BookHaven.">
+  <title>BookHaven | Discover Your Next Great Read</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="home">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home">
+        <span class="book-icon" aria-hidden="true"></span>BookHaven
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#books" data-show-all>Books</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="button cart-button" type="button" id="open-cart" aria-haspopup="dialog">
+        <span aria-hidden="true">🛒︎</span> Cart (<span id="cart-count">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <h1 id="hero-title">Discover Your Next<br>Great Read</h1>
+        <p>Explore a curated collection of books and find your next<br class="desktop-break"> adventure between the pages.</p>
+        <a class="button hero-button" href="#books" data-show-all>
+          Explore Books <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="categories page-width" id="categories" aria-labelledby="categories-title">
+      <h2 id="categories-title">Browse Categories</h2>
+      <div class="category-grid">
+        <button class="category fiction" type="button" data-category="Fiction" aria-pressed="false" aria-controls="book-grid">
+          <span class="book-icon" aria-hidden="true"></span>Fiction
+        </button>
+        <button class="category nonfiction" type="button" data-category="Non-Fiction" aria-pressed="false" aria-controls="book-grid">
+          <span class="category-icon binder-icon" aria-hidden="true">▤</span>Non-Fiction
+        </button>
+        <button class="category children" type="button" data-category="Children's" aria-pressed="false" aria-controls="book-grid">
+          <span class="category-icon" aria-hidden="true">☆</span>Children’s
+        </button>
+        <button class="category self-help" type="button" data-category="Self-Help" aria-pressed="false" aria-controls="book-grid">
+          <span class="category-icon" aria-hidden="true">♧</span>Self-Help
+        </button>
+      </div>
+    </section>
+
+    <section class="featured page-width" id="books" aria-labelledby="books-title">
+      <h2 id="books-title" aria-live="polite">Featured Books</h2>
+      <div class="book-grid" id="book-grid">
+        <article class="book-card" data-genres="Fiction|Children's">
+          <div class="cover garden-cover" aria-hidden="true">
+            <span>The Secret<br>Garden</span>
+            <small>Frances Hodgson Burnett</small>
+          </div>
+          <div class="book-info">
+            <h3>The Secret Garden</h3>
+            <p class="author">Frances Hodgson Burnett</p>
+            <p class="price">$12.99</p>
+            <button class="button add-button" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-genres="Fiction">
+          <div class="cover midnight-cover" aria-hidden="true">
+            <span>The<br>Midnight<br>Library</span>
+            <small>Matt Haig</small>
+          </div>
+          <div class="book-info">
+            <h3>The Midnight Library</h3>
+            <p class="author">Matt Haig</p>
+            <p class="price">$16.99</p>
+            <button class="button add-button" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-genres="Non-Fiction|Self-Help">
+          <div class="cover habits-cover" aria-hidden="true">
+            <span>Atomic<br>Habits</span>
+            <small>James Clear</small>
+          </div>
+          <div class="book-info">
+            <h3>Atomic Habits</h3>
+            <p class="author">James Clear</p>
+            <p class="price">$18.99</p>
+            <button class="button add-button" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-genres="Non-Fiction|Self-Help">
+          <div class="cover money-cover" aria-hidden="true">
+            <span>The Psychology<br>of Money</span>
+            <small>Morgan Housel</small>
+          </div>
+          <div class="book-info">
+            <h3>The Psychology of Money</h3>
+            <p class="author">Morgan Housel</p>
+            <p class="price">$15.99</p>
+            <button class="button add-button" type="button">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+      <p class="sr-only" id="cart-status" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="footer-grid page-width">
+      <section>
+        <h2>BookHaven</h2>
+        <p>Your neighborhood bookstore online.<br>Find stories worth getting lost in.</p>
+      </section>
+
+      <section>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#books" data-show-all>Books</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Contact Us</h2>
+        <ul class="contact">
+          <li><span aria-hidden="true">✉︎</span> <a href="mailto:hello@bookhaven.example">hello@bookhaven.example</a></li>
+          <li><span aria-hidden="true">☎︎</span> <a href="tel:+15550132048">(555) 013-2048</a></li>
+          <li><span aria-hidden="true">⌖</span> 123 Reading Lane</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Follow Us</h2>
+        <div class="social-links">
+          <a href="https://www.facebook.com/" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/" aria-label="Instagram">◎</a>
+          <a href="https://www.youtube.com/" aria-label="YouTube">▶︎</a>
+          <a href="https://www.pinterest.com/" aria-label="Pinterest">p</a>
+        </div>
+      </section>
+    </div>
+    <div class="footer-bottom">© 2026 BookHaven. All rights reserved.</div>
+  </footer>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <form method="dialog" class="dialog-header">
+      <h2 id="cart-title">Your cart</h2>
+      <button class="button" type="submit" aria-label="Close cart">×</button>
+    </form>
+    <p id="empty-cart">Your cart is empty.</p>
+    <ul id="cart-items"></ul>
+    <p id="cart-total" hidden></p>
+  </dialog>
+
+  <script>
+    const cards = [...document.querySelectorAll('.book-card')];
+    const categoryButtons = [...document.querySelectorAll('.category')];
+    const booksTitle = document.querySelector('#books-title');
+
+    function showCategory(category) {
+      for (const button of categoryButtons) {
+        button.setAttribute('aria-pressed', String(button.dataset.category === category));
+      }
+      for (const card of cards) {
+        card.hidden = Boolean(category && !card.dataset.genres.split('|').includes(category));
+      }
+      booksTitle.textContent = category ? category.replace("'", '’') + ' Books' : 'Featured Books';
+    }
+
+    for (const button of categoryButtons) {
+      button.addEventListener('click', () => {
+        showCategory(button.getAttribute('aria-pressed') === 'true' ? '' : button.dataset.category);
+      });
+    }
+    for (const link of document.querySelectorAll('[data-show-all]')) {
+      link.addEventListener('click', () => showCategory(''));
+    }
+
+    const cart = new Map();
+    const cartDialog = document.querySelector('#cart-dialog');
+    const cartCount = document.querySelector('#cart-count');
+    const cartStatus = document.querySelector('#cart-status');
+    const cartItems = document.querySelector('#cart-items');
+    const cartTotal = document.querySelector('#cart-total');
+    const emptyCart = document.querySelector('#empty-cart');
+    const currency = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+
+    function renderCart() {
+      cartItems.replaceChildren();
+      let count = 0;
+      let total = 0;
+
+      for (const [title, item] of cart) {
+        count += item.quantity;
+        total += item.price * item.quantity;
+
+        const row = document.createElement('li');
+        const description = document.createElement('span');
+        description.textContent = title + ' × ' + item.quantity + ' · ' + currency.format(item.price * item.quantity);
+
+        const remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'remove-item';
+        remove.textContent = 'Remove';
+        remove.setAttribute('aria-label', 'Remove one copy of ' + title);
+        remove.addEventListener('click', () => {
+          item.quantity -= 1;
+          if (item.quantity === 0) cart.delete(title);
+          renderCart();
+          (cartItems.querySelector('button') || cartDialog.querySelector('button')).focus();
+        });
+
+        row.append(description, remove);
+        cartItems.append(row);
+      }
+
+      cartCount.textContent = count;
+      emptyCart.hidden = count > 0;
+      cartTotal.hidden = count === 0;
+      cartTotal.textContent = 'Total ' + currency.format(total);
+    }
+
+    for (const card of cards) {
+      const title = card.querySelector('h3').textContent;
+      const price = Number(card.querySelector('.price').textContent.slice(1));
+      const button = card.querySelector('.add-button');
+
+      button.setAttribute('aria-label', 'Add ' + title + ' to cart');
+      button.addEventListener('click', () => {
+        const item = cart.get(title) || { price, quantity: 0 };
+        item.quantity += 1;
+        cart.set(title, item);
+        renderCart();
+        cartStatus.textContent = title + ' added to cart. ' + cartCount.textContent + ' items in cart.';
+      });
+    }
+
+    document.querySelector('#open-cart').addEventListener('click', () => cartDialog.showModal());
+  </script>
+</body>
+</html>
